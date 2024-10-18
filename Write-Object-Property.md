@@ -14,7 +14,7 @@ The best way to get details of your specific bacnet object/device is to gather d
 
 From the above the follow properties can be found:
 
-**msg.propertyId **
+### msg.propertyId
     * This is the 
          
 msg.objectId = { type: 5, instance: 204 }; 
