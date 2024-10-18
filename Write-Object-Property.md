@@ -1,5 +1,5 @@
 
-### Write Object Property Description & Usage
+### Message Properties
 
 Message properties to be passed to node:
 
